@@ -1,4 +1,4 @@
-**IMAP UOL Migration to Office 365**
+**UOL IMAP Migration to Office 365**
 
 [Doc ???]() <br>
 
@@ -6,7 +6,7 @@
 [????]() <br>
 [????]() <br>
 
-**Office 365 Migration to IMAP UOL**
+**Office 365 Migration to UOL IMAP **
 
 [????]() <br>
 [????]() <br>
