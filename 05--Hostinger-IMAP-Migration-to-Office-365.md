@@ -6,7 +6,7 @@
 [????]() <br>
 [????]() <br>
 
-**Erros cronológicos ce migração**
+**Erros cronológicos de migração**
 
 **Office 365 Migration to Hostinger IMAP **
 
@@ -14,4 +14,4 @@
 [????]() <br>
 [????]() <br>
 
-**Erros cronológicos ce migração**
+**Erros cronológicos de migração**
