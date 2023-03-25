@@ -2,8 +2,8 @@
 
 [Doc ]() <br>
 
-[Migração de Exchange Hosted Locaweb p/ Exchange Online do MS365 com a ferramenta MailStore Home](https://www.youtube.com/watch?v=rU-iw8_ZWN8)<br> <br>
-[????]() <br>
+[Migração de Exchange Hosted Locaweb p/ Exchange Online do MS365 com a ferramenta MailStore Home](https://www.youtube.com/watch?v=rU-iw8_ZWN8)<br>
+[Migrando caixas de correio da Locaweb para Microsoft Exchange Online com eM Client](https://www.youtube.com/watch?v=Y84iQLRujxs) <br>
 [????]() <br>
 
 **Erros cronológicos ce migração**
