@@ -3,6 +3,7 @@
 [Bittitan](https://www.bittitan.com/) - Recomendado para Exchange <br>
 [Mover](https://mover.io/index.html) - Recomendado para Sharepoint<br>
 [SharePoint (SPMT)](https://docs.microsoft.com/pt-br/sharepointmigration/introducing-the-sharepoint-migration-tool) - Recomendado para Sharepoint <br>
+[Sharegate](https://sharegate.com/features/teams-migration?gad_source=1&gclid=CjwKCAiAtt2tBhBDEiwALZuhAA1A0Ro8sp3nRlTiOjS8qg5uO4-0hSyjzI5db4LpbnB4qGftO1O6FhoCyrQQAvD_BwE) - Migrar Teams<br>
 [kdetools](https://www.kdetools.com/) - Geral <br>
 [cloudiway](https://cloudiway.com/) - Geral  <br> 
 
