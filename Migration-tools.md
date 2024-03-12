@@ -1,5 +1,6 @@
 **Migration tools**
 
+[**Portal de MIgração Office 365**](https://learn.microsoft.com/pt-br/sharepointmigration/migrate-to-sharepoint-online) <br>
 [Bittitan](https://www.bittitan.com/) - Recomendado para Exchange <br>
 [Mover](https://mover.io/index.html) - Recomendado para Sharepoint<br>
 [SharePoint (SPMT)](https://docs.microsoft.com/pt-br/sharepointmigration/introducing-the-sharepoint-migration-tool) - Recomendado para Sharepoint <br>
