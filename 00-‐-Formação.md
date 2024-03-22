@@ -9,3 +9,7 @@ Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365
 [Maneiras de migrar várias contas de email para o Microsoft 365 ou o Office 365](https://learn.microsoft.com/pt-br/Exchange/mailbox-migration/mailbox-migration) <br>
 [Migração para o Microsoft365: Veja 5 passos para uma migração de sucesso!](https://automate.center/blog/migracao-para-o-microsoft365-veja-5-passos-para-uma-migracao-de-sucesso/) <br>
 [Como Migrar a Sua Infraestrutura de Emails para o Microsoft 365, Exchange Online. Implementação Hibrida-Dicas](https://www.linkedin.com/pulse/como-migrar-sua-infraestrutura-de-emails-para-o-365-exchange-gando-/?originalSubdomain=pt) <br>
+
+**Outros**
+
+[MIGRAÇÃO DE EMAILS PARA O EXCHANGE VIA IMAP: UM GUIA PARA ADMINSTRADORES](https://jornada365.cloud/migracao-de-emails-para-o-exchange-via-imap-um-guia-para-adminstradores/) <br>
