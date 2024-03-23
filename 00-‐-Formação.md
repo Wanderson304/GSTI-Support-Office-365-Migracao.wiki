@@ -13,4 +13,4 @@ Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365
 **Outros**
 
 [MIGRAÇÃO DE EMAILS PARA O EXCHANGE VIA IMAP: UM GUIA PARA ADMINSTRADORES](https://jornada365.cloud/migracao-de-emails-para-o-exchange-via-imap-um-guia-para-adminstradores/) <br>
-[[sando o método de substituição do Exchange.](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/cutover-migration-to-office-365) <br>
+[[Usando o método de substituição do Exchange.](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/cutover-migration-to-office-365) <br>
