@@ -3,6 +3,7 @@
 [**Tipos de migração de e-mails**](https://learn.microsoft.com/pt-br/training/modules/explore-exchange-online/6-examine-email-migration-options) <br>
 [**Doc Portal de MIgração Office 365**](https://learn.microsoft.com/pt-br/sharepointmigration/migrate-to-sharepoint-online) <br>
 [**Doc Maneiras de migrar várias contas de email para o Microsoft 365 ou o Office 365**](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/mailbox-migration) <br>
+[Doc Saiba mais sobre a importação de arquivos PST da sua organização](https://learn.microsoft.com/pt-br/purview/importing-pst-files-to-office-365) <br>
 
 
 Tutorias e documentação sobre migrações de de e-mail POP e IMAP para o Office 365.
