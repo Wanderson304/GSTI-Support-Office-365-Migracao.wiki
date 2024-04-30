@@ -17,6 +17,7 @@ Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365
 
 **Outros**
 
+[Preparar um domínio nãooutable para sincronização de diretório](https://learn.microsoft.com/pt-br/microsoft-365/enterprise/prepare-a-non-routable-domain-for-directory-synchronization?view=o365-worldwide) - [[TOP - Mudar sufixos UPN ]]  <br> 
 [Migração método Hibrido](https://learn.microsoft.com/pt-br/training/modules/explore-exchange-online/6-examine-email-migration-options) <br>
 [Migração método de substituição do Exchange.](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/cutover-migration-to-office-365) <br>
 [Migração método em etapas de email no Exchange Online](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/perform-a-staged-migration/perform-a-staged-migration) <br> 
