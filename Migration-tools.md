@@ -2,12 +2,13 @@
 
 [**Portal de MIgração Office 365**](https://learn.microsoft.com/pt-br/sharepointmigration/migrate-to-sharepoint-online) <br>
 
+[Sharegate](https://sharegate.com/features/teams-migration?gad_source=1&gclid=CjwKCAiAtt2tBhBDEiwALZuhAA1A0Ro8sp3nRlTiOjS8qg5uO4-0hSyjzI5db4LpbnB4qGftO1O6FhoCyrQQAvD_BwE) - Geral [[Mais usada]]<br>
 [Bittitan](https://www.bittitan.com/) - Geral <br>
 [Fly AvePoint](https://www.avepoint.com/products/fly) -  Geral<br>
-[Sharegate](https://sharegate.com/features/teams-migration?gad_source=1&gclid=CjwKCAiAtt2tBhBDEiwALZuhAA1A0Ro8sp3nRlTiOjS8qg5uO4-0hSyjzI5db4LpbnB4qGftO1O6FhoCyrQQAvD_BwE) - Geral<br>
+[CodeTwo](https://www.codetwo.com/office-365-migration/) -  Recomendado para Exchange <br>
+
 [kdetools](https://www.kdetools.com/) - Geral <br>
 [cloudiway](https://cloudiway.com/) - Geral  <br> 
-[CodeTwo](https://www.codetwo.com/office-365-migration/) -  Recomendado para Exchange <br>
 [Mover](https://mover.io/index.html) - Recomendado para Sharepoint<br>
 [SharePoint (SPMT)](https://docs.microsoft.com/pt-br/sharepointmigration/introducing-the-sharepoint-migration-tool) - Recomendado para Sharepoint <br>
 
