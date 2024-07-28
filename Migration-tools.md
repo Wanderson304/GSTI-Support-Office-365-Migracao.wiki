@@ -11,7 +11,6 @@
 [cloudiway](https://cloudiway.com/) - Geral  <br> 
 [Mover](https://mover.io/index.html) - Recomendado para Sharepoint<br>
 
-[SharePoint (SPMT)](https://docs.microsoft.com/pt-br/sharepointmigration/introducing-the-sharepoint-migration-tool) - Sharepoint - [[Oficial]]<br>
 [Migração do SharePoint (SPMT)](https://learn.microsoft.com/pt-br/sharepointmigration/how-to-use-the-sharepoint-migration-tool) - Sharepoint - [[Oficial]]<br>
 
 
