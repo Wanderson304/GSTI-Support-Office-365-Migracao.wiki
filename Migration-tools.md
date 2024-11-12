@@ -12,6 +12,7 @@
 [Mover](https://mover.io/index.html) - Recomendado para Sharepoint<br>
 
 [Migração do SharePoint (SPMT)](https://learn.microsoft.com/pt-br/sharepointmigration/how-to-use-the-sharepoint-migration-tool) - Sharepoint - [[Oficial]]<br>
+[7 Ferramentas de Migração para o Office 365](https://www.linkedin.com/pulse/7-ferramentas-de-migra%25C3%25A7%25C3%25A3o-para-o-office-365-wellington-ag%25C3%25A1pto-eavpf/) <br>
 
 
 **Outros**
