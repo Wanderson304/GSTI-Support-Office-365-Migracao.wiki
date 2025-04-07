@@ -8,3 +8,8 @@
 [Transformando a Comunicação Empresarial: Um Estudo de Caso da Migração para o Exchange Online](https://revistaft.com.br/transformando-a-comunicacao-empresarial-um-estudo-de-caso-da-migracao-para-o-exchange-online/) <br>
 [Migrating from Microsoft Exchange to O365](https://www.udemy.com/course/migrating-from-microsoft-exchange-to-o365/?amp%3Butm_medium=web&amp%3Butm_campaign=careers24octlaunch&amp%3Bpmtag=CAREERS24LEARN15&amp%3Baff_code=Ewh3Y1lWQH8FQR93MkBPbG1RGXFfW1h8B14ZeU5TQ3YBRxFzWj5XMRM%3D&utm_source=adwords&utm_medium=udemyads&utm_campaign=Search_DSA_GammaCatchall_NonP_la.EN_cc.ROW-English&campaigntype=Search&portfolio=ROW-English&language=EN&product=Course&test=&audience=DSA&topic=&priority=Gamma&utm_content=deal4584&utm_term=_._ag_169801645584_._ad_700876640602_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=CjwKCAjwzMi_BhACEiwAX4YZUNfdkByJLI1ouRkURXemvFMm75oAe_wlzw-FcCesonGynNT7VIPl2hoC33cQAvD_BwE&couponCode=2021PM25) <br>
 
+[As 5 principais maneiras de migrar o Exchange 2019 para o Office 365 passo a passo](https://www.linkedin.com/pulse/migrate-exchange-2019-office-365-step-shobhit-jain-axp7c/) <br>
+[Como migrar do Exchange para o Office 365: um guia passo a passo](https://www.epcgroup.net/exchange-to-office-365-migration/) <br>
+[Migrar e-mail para Exchange Online com o método de transferência do Exchange](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/cutover-migration-to-office-365) <br>
+
+
