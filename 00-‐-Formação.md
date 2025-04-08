@@ -4,6 +4,9 @@
 [**Doc Maneiras de migrar várias contas de email para o Microsoft 365 ou o Office 365**](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/mailbox-migration) - [[Exchange Local]] <br>
 [Doc Saiba mais sobre a importação de arquivos PST da sua organização](https://learn.microsoft.com/pt-br/purview/importing-pst-files-to-office-365) <br>
 [Doc opção de migração certa para a sua organização](https://learn.microsoft.com/pt-br/training/modules/explore-exchange-online/7-select-right-migration-option-for-your-organization) <br>
+
+Associado a [Exchange server](https://github.com/Wanderson304/GSTI-Software-Colabora-o-e-App/wiki/1---Forma%C3%A7%C3%A3o) <br>
+
 [Cutover migration | Migrate onpremise Exchange mailboxes to Office 365 using Cutover migration](https://www.youtube.com/watch?v=77yuocjjT84) - [[TOP]] <br>
 [How to migrate emails Microsoft 365 | New Exchange migration tool](https://www.youtube.com/watch?v=VgooyYbgEJU) - [[TOP]] <br>
 [Como migrar grupos de distribuição para o Microsoft 365](https://www.youtube.com/watch?v=pHMva0hoeZI) - [[TOP]] - <br>
