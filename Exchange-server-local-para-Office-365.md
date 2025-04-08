@@ -17,12 +17,4 @@ Associado a [Exchange server](https://github.com/Wanderson304/GSTI-Software-Cola
 [Cutover migration | Migrate onpremise Exchange mailboxes to Office 365 using Cutover migration](https://www.youtube.com/watch?v=77yuocjjT84) - [[TOP]] <br>
 [How to migrate emails Microsoft 365 | New Exchange migration tool](https://www.youtube.com/watch?v=VgooyYbgEJU) - [[TOP]] <br>
 [Como migrar grupos de distribuição para o Microsoft 365](https://www.youtube.com/watch?v=pHMva0hoeZI) - [[TOP]] - <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-
-
-
+[What is IMAP Migration | How IMAP Migration works | Migrate Emails from Outlook.com to Office 365](https://www.youtube.com/watch?v=rPyyHpMz5Pw) <br>
