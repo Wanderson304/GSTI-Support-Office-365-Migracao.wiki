@@ -2,6 +2,8 @@
 
 [Doc Maneiras de migrar várias contas de email para o Microsoft 365 ou o Office 365](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/mailbox-migration) <br>
 
+Associado a [Exchange server](https://github.com/Wanderson304/GSTI-Software-Colabora-o-e-App/wiki/1---Forma%C3%A7%C3%A3o) <br>
+
 [Migração do Exchange Hospedado para o Office 365 - um guia completo](https://recoverit.wondershare.com.br/email-tips/exchange-to-office-365-migration.html#:~:text=A%20melhor%20maneira%20de%20migrar,mover%20e%20clique%20em%20Avan%C3%A7ar.) <br>
 [Migrando e mails para o Exchange Online - Azure Week Ed. 2](https://www.youtube.com/watch?v=p-OU9Ho0_AA) <br>
 [Migrando do Exchange Server para o Microsoft 365](https://www.linkedin.com/feed/update/urn:li:activity:7169151840461307904/) - [[TOP]] <br>
@@ -11,5 +13,16 @@
 [As 5 principais maneiras de migrar o Exchange 2019 para o Office 365 passo a passo](https://www.linkedin.com/pulse/migrate-exchange-2019-office-365-step-shobhit-jain-axp7c/) <br>
 [Como migrar do Exchange para o Office 365: um guia passo a passo](https://www.epcgroup.net/exchange-to-office-365-migration/) <br>
 [Migrar e-mail para Exchange Online com o método de transferência do Exchange](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/cutover-migration-to-office-365) <br>
+
+[Cutover migration | Migrate onpremise Exchange mailboxes to Office 365 using Cutover migration](https://www.youtube.com/watch?v=77yuocjjT84) - [[TOP]] <br>
+[How to migrate emails Microsoft 365 | New Exchange migration tool](https://www.youtube.com/watch?v=VgooyYbgEJU) - [[TOP]] <br>
+[Como migrar grupos de distribuição para o Microsoft 365](https://www.youtube.com/watch?v=pHMva0hoeZI) - [[TOP]] - <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 
 
