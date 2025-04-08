@@ -9,6 +9,7 @@
 [How to Migrate from Gsuite (GMAIL) to Office365 - Step by Step demo](https://www.youtube.com/watch?v=1FTGIcNWRQ4) <br>
 [Migração de Google Apps para Office365 (Na Prática)](https://www.youtube.com/watch?v=34TzUv33hyo&t=2s) - **Antigo**<br> 
 [Como migrar e-mails do Google Workspace para o Microsoft 365 e criar um ambiente de coexistência](https://www.youtube.com/watch?v=Fcw23XJr3dU) <br>
+[Google Workspace to Microsoft 365 Migration, Google to Office 365 Migration, G Suite Migration](https://www.youtube.com/watch?v=5IkIA_kC2OU) <br>
 
 **Erros cronológicos ce migração**
 
